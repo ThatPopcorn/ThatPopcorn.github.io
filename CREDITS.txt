@@ -1,0 +1,24 @@
+Chess Academy: credits and licences
+===================================
+
+Classic chess pieces
+  Author:  Colin M.L. Burnett
+  Licence: GNU GPL version 2 or later  (https://www.gnu.org/licenses/gpl-2.0.txt)
+  Source:  the "cburnett" set as distributed by the Lichess project
+           https://github.com/lichess-org/lila/tree/master/public/piece/cburnett
+  Used unmodified, embedded in index.html.
+
+Sound effects (move, capture, check, game start, win, loss, draw)
+  Author:  Enigmahack
+  Licence: GNU AGPL version 3 or later  (https://www.gnu.org/licenses/agpl-3.0.txt)
+  Source:  the "sfx" set as distributed by the Lichess project
+           https://github.com/lichess-org/lila/tree/master/public/sound/sfx
+  Changes: re-encoded to mono 64 kbps MP3, embedded in index.html.
+
+Everything else was made for this app: the chess engine, the lessons, the
+puzzles, the "Academy" piece set, the interface, and the short synthesised
+tones used for move grades and warnings.
+
+These licences let you use, copy and share the files freely. If you pass the
+app on to other people, keep this file with it, and share it under the same
+terms as far as the pieces and sounds are concerned.
