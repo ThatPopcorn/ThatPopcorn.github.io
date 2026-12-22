@@ -16,7 +16,8 @@ Sound effects (move, capture, check, game start, win, loss, draw)
   Changes: re-encoded to mono 64 kbps MP3, embedded in index.html.
 
 Fonts
-  Figtree, by Erik Kennedy, and Bricolage Grotesque, by Mathieu Triay.
+  Besley, by the Besley Project Authors (indestructible type), and
+  Schibsted Grotesk, by the Schibsted Grotesk Project Authors.
   Licence: SIL Open Font License 1.1  (https://openfontlicense.org)
   Latin subsets, embedded in index.html.
 
