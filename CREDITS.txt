@@ -16,8 +16,7 @@ Sound effects (move, capture, check, game start, win, loss, draw)
   Changes: re-encoded to mono 64 kbps MP3, embedded in index.html.
 
 Fonts
-  Besley, by the Besley Project Authors (indestructible type), and
-  Schibsted Grotesk, by the Schibsted Grotesk Project Authors.
+  Rubik, by the Rubik Project Authors.
   Licence: SIL Open Font License 1.1  (https://openfontlicense.org)
   Latin subsets, embedded in index.html.
 
@@ -28,3 +27,13 @@ tones used for move grades and warnings.
 These licences let you use, copy and share the files freely. If you pass the
 app on to other people, keep this file with it, and share it under the same
 terms as far as the pieces and sounds are concerned.
+
+Gambit names and move orders
+  lichess-org/chess-openings, released under CC0 (public domain).
+  Explanations, evaluations, puzzles and quiz questions were written or
+  generated for this app.
+
+Game review method
+  The accuracy formula and the opening, middlegame and endgame split follow the
+  methods published by Lichess (lichess.org/page/accuracy). The review code is
+  original to this app.

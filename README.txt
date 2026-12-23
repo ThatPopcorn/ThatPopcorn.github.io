@@ -45,4 +45,6 @@ Good to know
   new files in and commit. They replace the old ones. The app picks up the
   new version the next time it is opened while online (it can take a
   second launch to show).
+- Every finished game gets a full review: accuracy, graph, key moments and
+  your mistakes to practise. Your last 30 games stay under Play.
 - Credits and licences for the pieces and sounds are in CREDITS.txt.
