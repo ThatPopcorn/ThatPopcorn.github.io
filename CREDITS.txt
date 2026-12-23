@@ -21,7 +21,7 @@ Fonts
   Latin subsets, embedded in index.html.
 
 Everything else was made for this app: the chess engine, the lessons, the
-puzzles, the "Academy" piece set, the coach, the icons, the interface, and the short synthesised
+puzzles, the "Academy" piece set, the logo and app icons, the coach, the icons, the interface, and the short synthesised
 tones used for move grades and warnings.
 
 These licences let you use, copy and share the files freely. If you pass the

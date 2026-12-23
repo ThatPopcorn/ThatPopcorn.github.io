@@ -1,5 +1,5 @@
 /* Chess Academy service worker: keeps a copy of the whole app so it opens with no connection. */
-const CACHE='chess-academy-20261223201230';
+const CACHE='chess-academy-20261223204736';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));
